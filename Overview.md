@@ -1,3 +1,14 @@
+# Getting Started
+**Ensure the code is running on your system**
+1. Clone or download the repository  
+1. Run the *pycgm_embed.py* file
+1. Check the *SampleData* folder for a newly created *.csv* results file
+
+**Change the file to calculate**
+1. Open the *pyCGM_Helpers.py* file
+1. Modify/Add a file directory and name
+1. Change the loading value in *main()* function of the *pycgm_embed.py* file
+
 ## Setting up the calculation
 Besides the pyCGM code, the three types of data needed are:
 1. A dictionary of subject measurements that correspond to the PlugInGait naming conventions from a vsk file
